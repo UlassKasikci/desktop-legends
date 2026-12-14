@@ -1,0 +1,246 @@
+{
+  "ronin": {
+    "file": "ronin_sheet.png",
+    "cell": [
+      171,
+      155
+    ],
+    "rows": {
+      "idle": [
+        0,
+        10
+      ],
+      "run": [
+        1,
+        10
+      ],
+      "jump": [
+        2,
+        10
+      ],
+      "attack": [
+        3,
+        10
+      ],
+      "dash": [
+        4,
+        10
+      ],
+      "hurt": [
+        5,
+        10
+      ]
+    }
+  },
+  "karakasa": {
+    "file": "karakasa_sheet.png",
+    "cell": [
+      125,
+      94
+    ],
+    "rows": {
+      "idle": [
+        0,
+        8
+      ],
+      "move": [
+        1,
+        8
+      ],
+      "action": [
+        2,
+        7
+      ],
+      "special": [
+        3,
+        7
+      ],
+      "death": [
+        4,
+        7
+      ]
+    }
+  },
+  "oni_imp": {
+    "file": "oni_imp_sheet.png",
+    "cell": [
+      175,
+      127
+    ],
+    "rows": {
+      "idle": [
+        0,
+        9
+      ],
+      "move": [
+        1,
+        9
+      ],
+      "action": [
+        2,
+        7
+      ],
+      "special": [
+        3,
+        8
+      ],
+      "death": [
+        4,
+        7
+      ]
+    }
+  },
+  "tengu": {
+    "file": "tengu_sheet.png",
+    "cell": [
+      168,
+      82
+    ],
+    "rows": {
+      "idle": [
+        0,
+        7
+      ],
+      "move": [
+        1,
+        7
+      ],
+      "action": [
+        2,
+        6
+      ],
+      "special": [
+        3,
+        6
+      ],
+      "death": [
+        4,
+        7
+      ]
+    }
+  },
+  "ghost": {
+    "file": "ghost_sheet.png",
+    "cell": [
+      189,
+      120
+    ],
+    "rows": {
+      "idle": [
+        0,
+        7
+      ],
+      "move": [
+        1,
+        9
+      ],
+      "action": [
+        2,
+        7
+      ],
+      "death": [
+        3,
+        7
+      ]
+    }
+  },
+  "onmyoji": {
+    "file": "onmyoji_sheet.png",
+    "cell": [
+      153,
+      119
+    ],
+    "rows": {
+      "idle": [
+        0,
+        7
+      ],
+      "move": [
+        1,
+        7
+      ],
+      "action": [
+        2,
+        6
+      ],
+      "death": [
+        3,
+        6
+      ]
+    }
+  },
+  "oni_lord": {
+    "file": "oni_lord_sheet.png",
+    "cell": [
+      307,
+      196
+    ],
+    "rows": {
+      "idle": [
+        0,
+        7
+      ],
+      "move": [
+        1,
+        6
+      ],
+      "action": [
+        2,
+        7
+      ],
+      "death": [
+        3,
+        6
+      ]
+    }
+  },
+  "fx": {
+    "file": "fx_sheet.png",
+    "cell": [
+      339,
+      114
+    ],
+    "rows": {
+      "idle": [
+        0,
+        7
+      ],
+      "run": [
+        1,
+        7
+      ],
+      "jump": [
+        2,
+        7
+      ],
+      "attack": [
+        3,
+        7
+      ],
+      "dash": [
+        4,
+        7
+      ],
+      "hurt": [
+        5,
+        7
+      ]
+    }
+  },
+  "bg": {
+    "far": "bg_far.png",
+    "mid": "bg_mid.png",
+    "near": "bg_near.png"
+  },
+  "ground": {
+    "file": "ground_strip.png"
+  },
+  "ui_bars": {
+    "hp_frame": "ui_hp_frame.png",
+    "hp_fill": "ui_hp_fill.png",
+    "mana_frame": "ui_mana_frame.png",
+    "mana_fill": "ui_mana_fill.png",
+    "xp_frame": "ui_xp_frame.png",
+    "boss_frame": "ui_boss_frame.png"
+  }
+}
